@@ -16,9 +16,9 @@
 // Keyed by file name. `type` drives the JSON-LD (see pageGraph).
 export const PAGES = {
   'index.html': {
-    title: 'Shavindu Rashmika | Social Media Strategist & Visual Creator',
+    title: 'Shavindu Rashmika | Social Media Manager & Meta Ads',
     description:
-      'Shavindu Rashmika (W.S.R. Rathnayaka) is a Social Media Strategist & Visual Creator in Sri Lanka: strategy, content, photography, video and design.',
+      'Shavindu Rashmika (W.S.R. Rathnayaka) is a Social Media Manager and Meta Ads specialist in Sri Lanka who shoots, edits and designs the content too.',
     type: 'home',
   },
   'logo.html': {
@@ -36,13 +36,13 @@ export const PAGES = {
   'social.html': {
     title: 'Social Media Post Design | Shavindu Rashmika, Sri Lanka',
     description:
-      'Social media post designs by Shavindu Rashmika, a social media strategist in Sri Lanka: product launches, promotions and campaign creatives made to sell.',
+      'Social media post designs by Shavindu Rashmika, a social media manager in Sri Lanka: product launches, promotions and campaign creatives made to sell.',
     type: 'gallery', name: 'Social Media Design',
   },
   'merch.html': {
     title: 'Merch & Apparel Design | Shavindu Rashmika',
     description:
-      'Merchandise and apparel design by Shavindu Rashmika, a visual creator in Sri Lanka: T-shirts, hoodies, caps and branded apparel for clients, teams and events.',
+      'Merchandise and apparel design by Shavindu Rashmika, a visual creator in Sri Lanka: a collection of 20 graphic T-shirt designs, each shown on a mockup.',
     type: 'gallery', name: 'Merch & Apparel Design',
   },
   'wildlife.html': {
@@ -59,7 +59,7 @@ export const PAGES = {
   },
   '404.html': {
     title: 'Page not found | Shavindu Rashmika',
-    description: 'This page doesn’t exist. Head back to the portfolio of Shavindu Rashmika, Social Media Strategist & Visual Creator in Sri Lanka.',
+    description: 'This page doesn’t exist. Head back to the portfolio of Shavindu Rashmika, Social Media Manager and Meta Ads specialist in Sri Lanka.',
     type: 'utility', robots: 'noindex, follow', canonical: false,
   },
   // Old query-string URLs, kept only to redirect to the static pages.

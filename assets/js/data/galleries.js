@@ -32,7 +32,7 @@ window.SITE.galleries = {
   logo: {
     title: 'Logo Design',
     eyebrow: 'Identity',
-    intro: 'Unique identities and visual stories, built to be recognised at a glance.',
+    intro: 'Logos I’ve designed for a guest house, a billiards venue, online shops and a computer store, plus a few more concepts.',
     blocks: [
       {
         type: 'features',
@@ -42,35 +42,35 @@ window.SITE.galleries = {
             alt: 'Tranquil Rest Kosnathota–Godakawela logo: green triangle with a four-point star above flowing river lines',
             title: 'Tranquil Rest Kosnathota',
             kicker: 'Riverside Guest House Identity',
-            text: 'Logo for a riverside guest house in Kosnathota–Godakawela. A dark-green triangle framing a four-point star sits above three flowing lines that echo the river, paired with a serif wordmark. The symbol also works on its own.',
+            text: 'Logo for a riverside guest house in Kosnathota–Godakawela: a dark-green triangle around a four-point star, above three flowing lines for the river, with a serif wordmark. The symbol also works on its own.',
           },
           {
             src: 'assets/img/brands/bizmax/bizmax-logo.webp',
             alt: 'BizMax Solutions logo: a tilted, rounded black hash symbol with an orange square at its centre, above a rounded BizMax Solutions wordmark',
             title: 'BizMax Solutions',
             kicker: 'Digital Agency · Brand Identity',
-            text: 'Logo for BizMax Solutions, a digital growth agency. A bold, tilted, rounded hash symbol frames an orange square at its centre, paired with a friendly rounded wordmark in black, with the orange accent as the brand’s signature colour.',
+            text: 'Logo for BizMax Solutions, a digital growth agency: a bold, tilted, rounded hash symbol around an orange square, with a friendly rounded wordmark in black. The orange accent is the brand’s signature colour.',
           },
           {
             src: 'assets/img/branding/space-billiards/space-billiards-logo.webp',
             alt: 'Space Billiards logo: silhouette of a player lining up a cue shot above the word SPACE',
             title: 'Space Billiards',
             kicker: 'Billiards Venue Identity',
-            text: 'Logo for a billiards venue: a player silhouette lining up a cue shot sits on top of a heavy SPACE wordmark, in a single dark colour.',
+            text: 'Logo for a billiards venue: a player lining up a cue shot, on top of a heavy SPACE wordmark, in one dark colour.',
           },
           {
             src: 'assets/img/logo/d2d.webp',
             alt: 'Day To Day Deals logo',
             title: 'Day To Day Deals',
             kicker: 'Online Retail Brand Identity',
-            text: 'Day To Day Deals is a dynamic online retail store on Facebook, specializing in small electronics and home accessories. The goal was to create a versatile and approachable visual identity that stands out in a social media feed. The design focuses on simplicity and trust, ensuring high visibility across digital platforms.',
+            text: 'Day To Day Deals sells small electronics and home accessories through its Facebook store. It needed an approachable identity that stands out in a social media feed, so I kept the design simple and easy to trust.',
           },
           {
             src: 'assets/img/logo/apex.webp',
             alt: 'APEX Computers logo',
             title: 'APEX Computers',
             kicker: 'Tech & Hardware Branding',
-            text: "Apex Computers is a dedicated provider of high-performance computers and accessories. The brand needed a visual identity that reflects modern technology, speed, and reliability. We designed a sharp, geometric logo that embodies the concept of 'Apex'—representing top-tier quality and cutting-edge hardware solutions.",
+            text: "Apex Computers sells high-performance computers and accessories. The brand needed to look modern, fast and reliable, so I designed a sharp, geometric logo around the idea of an apex: the top of the range.",
           },
         ],
       },
@@ -106,9 +106,9 @@ window.SITE.galleries = {
     ],
   },
   branding: {
-    title: 'Brand Case Studies',
+    title: 'Brand Identity',
     eyebrow: 'Visual identity',
-    intro: 'Complete design systems that tell a story, from the logo to every place the brand shows up.',
+    intro: 'Full brand identities, from the logo to everywhere the brand shows up.',
     blocks: [
       {
         type: 'cases',
@@ -116,7 +116,7 @@ window.SITE.galleries = {
           {
             name: 'Tranquil Rest',
             kicker: 'Riverside Guest House · Kosnathota',
-            text: 'Complete brand identity for a riverside guest house in Kosnathota. A custom dark-green logo with a flowing river motif anchors the brand, carried through professional green and yellow visiting cards with a modern dual Call / WhatsApp layout that makes booking effortless.',
+            text: 'A full brand identity for a riverside guest house in Kosnathota. A custom dark-green logo with a flowing river motif leads it, carried onto green-and-yellow visiting cards that show both Call and WhatsApp, so booking is easy.',
             hero: {
               src: 'assets/img/branding/tranquil-rest/tranquil-rest-logo.webp',
               alt: 'Tranquil Rest Kosnathota–Godakawela logo: green triangle with a four-point star above flowing river lines',
@@ -154,7 +154,7 @@ window.SITE.galleries = {
           {
             name: 'Space Billiards',
             kicker: 'Billiards Venue · Brand & Social',
-            text: 'Brand identity and social media visuals for a billiards venue. The player-silhouette logo is carried through the promotional creatives, brand visuals, 9-ball match-highlight reels and giveaways I produced for the venue.',
+            text: 'Brand identity and social media visuals for a billiards venue. I carried the player-silhouette logo through the promos, brand visuals, 9-ball highlight reels and giveaways I produced for the venue.',
             hero: {
               src: 'assets/img/branding/space-billiards/space-billiards-logo.webp',
               alt: 'Space Billiards logo: silhouette of a player lining up a cue shot above the word SPACE',
@@ -187,7 +187,7 @@ window.SITE.galleries = {
           {
             name: 'APEX',
             kicker: 'Computer Store',
-            text: 'A bold visual identity for a modern computer store. The branding focuses on speed, technology, and reliability, using a sharp geometric logo and a dark, premium color palette to appeal to tech enthusiasts and professionals.',
+            text: 'A bold identity for a modern computer store, built around speed, technology and reliability: a sharp geometric logo and a dark colour palette aimed at tech enthusiasts and professionals.',
             hero: { src: 'assets/img/brand/apex/3.webp', alt: 'APEX brand identity — key visual' },
             images: [
               { src: 'assets/img/brand/apex/2.webp', alt: 'APEX brand identity — application 1' },
@@ -199,7 +199,7 @@ window.SITE.galleries = {
           {
             name: 'Herba',
             kicker: 'Wellness Beverage Branding',
-            text: "Herba is a revitalizing herbal beverage brand rooted in traditional wellness. The design strategy focused on communicating vitality and natural health. We chose fresh green hues and organic shapes to highlight the drink's restorative ingredients, positioning it as a refreshing choice for a balanced lifestyle.",
+            text: "Herba is a herbal drink rooted in traditional wellness. I used fresh greens and organic shapes to put its restorative ingredients first and make it feel fresh and healthy.",
             hero: { src: 'assets/img/brand/herba/1.webp', alt: 'Herba brand identity — key visual' },
             images: [
               { src: 'assets/img/brand/herba/5.webp', alt: 'Herba brand identity — application 1' },
@@ -211,7 +211,7 @@ window.SITE.galleries = {
           {
             name: 'Nature Glow',
             kicker: 'Organic Skincare Identity',
-            text: "Nature Glow represents the essence of organic beauty. This branding project for a herbal skincare line emphasizes purity and earthiness. We utilized a soft, natural color palette and elegant typography to communicate the product's organic origin and gentle healing properties, appealing to health-conscious consumers.",
+            text: "Branding for Nature Glow, a herbal skincare line. I used a soft, natural palette and elegant type to show the products’ organic origin and gentle healing properties, with health-conscious buyers in mind.",
             hero: {
               src: 'assets/img/brand/nature-glow/3.webp',
               alt: 'Nature Glow brand identity — key visual',
@@ -234,7 +234,7 @@ window.SITE.galleries = {
           {
             name: 'Salon Roo',
             kicker: 'Unisex Salon & Grooming',
-            text: "Salon Roo is a modern unisex salon dedicated to style and personal care. The branding aims for a sleek, gender-neutral appeal that feels inclusive and professional. The visual system uses sharp typography and a sophisticated color scheme to reflect the salon's commitment to high-quality grooming and transformation.",
+            text: "Salon Roo is a modern unisex salon. The branding is sleek and gender-neutral so it feels inclusive and professional, with sharp type and a refined colour scheme to match its high-quality grooming.",
             hero: { src: 'assets/img/brand/salon-roo/4.webp', alt: 'Salon Roo brand identity — key visual' },
             images: [
               { src: 'assets/img/brand/salon-roo/1.webp', alt: 'Salon Roo brand identity — application 1' },
@@ -246,7 +246,7 @@ window.SITE.galleries = {
           {
             name: 'SS Cafe',
             kicker: 'Modern Coffee House Branding',
-            text: 'SS Cafe captures the warm and inviting atmosphere of a modern coffee house. The visual identity blends rustic charm with contemporary aesthetics. Using rich brown tones and clean lines, the branding evokes the aroma of freshly brewed coffee, creating a welcoming space for conversation and relaxation.',
+            text: 'Branding for SS Cafe, a modern coffee house. Rich browns and clean lines mix rustic charm with a contemporary look, for a warm place to sit and talk.',
             hero: { src: 'assets/img/brand/ssccafe/8.webp', alt: 'SS Cafe brand identity — key visual' },
             images: [
               { src: 'assets/img/brand/ssccafe/1.webp', alt: 'SS Cafe brand identity — application 1' },
@@ -262,11 +262,11 @@ window.SITE.galleries = {
   social: {
     title: 'Social Media Design',
     eyebrow: 'Content creation',
-    intro: 'Scroll-stopping social media posts for retail and lifestyle brands, made to sell.',
+    intro: 'Product and promo posts I designed for retail and lifestyle brands, made to sell.',
     blocks: [
       {
         type: 'grid',
-        title: 'Tech & gadgets',
+        title: 'Retail promos',
         variant: 'square',
         items: [
           {
@@ -329,7 +329,7 @@ window.SITE.galleries = {
   merch: {
     title: 'Merchandise & Apparel',
     eyebrow: 'Product design',
-    intro: 'Turning brands into wearable art and lifestyle products.',
+    intro: 'Graphic T-shirt designs, each shown on a mockup.',
     blocks: [
       {
         type: 'grid',
@@ -443,7 +443,7 @@ window.SITE.galleries = {
   wildlife: {
     title: 'Wildlife Moments',
     eyebrow: 'Through the lens',
-    intro: 'Capturing the beauty of Sri Lankan wildlife, from Udawalawe’s herds to the garden at dawn.',
+    intro: 'Sri Lankan wildlife, from Udawalawe’s herds to the garden at dawn.',
     blocks: [
       {
         type: 'masonry',
@@ -546,7 +546,7 @@ window.SITE.galleries = {
     title: 'Lifestyle & Portraits',
     eyebrow: 'Photography',
     intro:
-      'People and places across Sri Lanka, from the tea country to the hills of Ella, captured with a quiet, editorial eye.',
+      'People and places across Sri Lanka, from the tea country to the hills of Ella.',
     blocks: [
       {
         type: 'masonry',
@@ -591,7 +591,7 @@ window.SITE.galleries = {
       },
       {
         type: 'cta',
-        title: 'Interested in booking a session?',
+        title: 'Want to book a session?',
         text: 'Weddings, portraits and events. Message me on WhatsApp to check availability.',
         label: 'Book on WhatsApp',
         href: 'https://wa.me/94711098429',

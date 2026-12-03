@@ -7,16 +7,21 @@ window.SITE = window.SITE || {};
 
 window.SITE.experience = [
   {
-    role: 'Freelance Social Media Designer, Photographer & Visual Creator',
+    role: 'Freelance Social Media Manager & Content Creator',
     org: 'Freelance',
+    orgDetail: 'Madu Fashion · Tranquil Rest · Space Billiards',
     period: '2021 — Present',
     current: true,
     points: [
-      'Plan and run social media for small businesses in hospitality, leisure and retail, from content calendars to campaigns and giveaways.',
-      'Shoot, edit and colour-grade the photo and video content myself, including reels and event coverage.',
-      'Design the brand identities, logos and social creatives that keep every channel consistent.',
+      'Manage Facebook and Instagram for retail, hospitality and leisure brands in Meta Business Suite: the content calendar, scheduling and the community inbox.',
+      'Plan and optimise campaigns in Meta Ads Manager, using messaging objectives that send local buyers straight to Messenger and WhatsApp.',
+      'Write the copy in Sinhala and English, and shoot, edit and design the posts, reels and ad creatives myself.',
+      'Run giveaways and promotions to grow followers and get customers through the door.',
     ],
-    tags: ['Social Media Management', 'Content Strategy', 'Photography', 'Videography', 'Brand Identity', 'Graphic Design'],
+    tags: ['Meta Ads Manager', 'Meta Business Suite', 'Messenger & WhatsApp Funnels', 'Content Calendars', 'Sinhala Copywriting', 'Reels', 'Photography', 'Graphic Design'],
+    links: [
+      { label: 'Madu Fashion case study', icon: 'fa-solid fa-arrow-right', url: 'case-studies/madu-fashion.html', internal: true },
+    ],
   },
   {
     role: 'ICT & Digital Media Intern',
@@ -24,9 +29,9 @@ window.SITE.experience = [
     orgDetail: 'PM · PMR · ILM',
     period: 'Dec 2025 — Aug 2026',
     points: [
-      'Managed social media strategy and content for three photography brands: Peak Moments, Peak Moments by Rumesh and I Like Media.',
-      'Photographed and filmed boutique weddings and corporate events, through to editing and colour grading.',
-      'Designed and built all three official brand websites, keeping one visual language across the group.',
+      'Managed Facebook and Instagram for three photography brands (Peak Moments, Peak Moments by Rumesh and I Like Media) on a shared content calendar.',
+      'Photographed and filmed boutique weddings and corporate events, then edited them into reels, carousels and posts.',
+      'Designed and built the three brands’ official websites, where visitors from social media can send a booking enquiry.',
     ],
     tags: [
       'Sony Alpha A7 III', 'Canon EOS R6', 'DJI Air 3S', 'DJI Ronin',
@@ -42,7 +47,7 @@ window.SITE.experience = [
     orgDetail: 'Pallebedda',
     period: '2020 — 2021',
     points: [
-      'Supported daily banking operations and improved workflow efficiency using digital tools.',
+      'Handled daily branch work and used digital tools to make routine tasks faster.',
     ],
     tags: ['Operations', 'Customer Service'],
   },
@@ -59,10 +64,10 @@ window.SITE.education = [
 
 window.SITE.expertise = [
   {
-    title: 'Social Media Strategy',
+    title: 'Social Media & Meta Ads',
     icon: 'fa-solid fa-bullhorn',
-    summary: 'Channel strategy, content planning and campaigns built around what the brand needs to grow.',
-    items: ['Social Media Management', 'Content Strategy', 'Content Planning', 'Campaigns & Giveaways', 'Paid Ads'],
+    summary: 'I run Facebook and Instagram pages, and Meta Ads campaigns that turn reach into WhatsApp and Messenger enquiries.',
+    items: ['Social Media Management', 'Meta Ads Manager', 'Meta Business Suite', 'Content Calendars', 'Messenger & WhatsApp Funnels', 'Giveaway Campaigns', 'Google Ads (foundational)'],
   },
   {
     title: 'Content Production',
@@ -73,7 +78,7 @@ window.SITE.expertise = [
   {
     title: 'Design & Brand Identity',
     icon: 'fa-solid fa-pen-nib',
-    summary: 'Logos, brand systems and social creatives that make every post look like the same brand.',
+    summary: 'Logos, brand systems and social creatives that keep every post looking like one brand.',
     items: ['Brand Identity', 'Logo Design', 'Social Media Design', 'Print & Merch'],
   },
   {
