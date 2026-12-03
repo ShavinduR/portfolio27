@@ -94,8 +94,7 @@ window.SITE.caseStudies = [
     ],
     tools: ['Meta Ads Manager', 'Meta Business Suite', 'Facebook', 'Instagram', 'Messenger & WhatsApp funnels', 'Sinhala Copywriting', 'Photoshop', 'Canva'],
     links: [
-      // Paste the shop's page URLs, then run `npm run build`:
-      // { label: 'Facebook page', url: 'https://www.facebook.com/…', icon: 'fab fa-facebook-f' },
+      { label: 'Madu Fashion on Facebook', url: 'https://www.facebook.com/share/1CSpePE1nn/', icon: 'fab fa-facebook-f' },
       // { label: 'Instagram', url: 'https://www.instagram.com/…', icon: 'fab fa-instagram' },
     ],
   },
@@ -139,11 +138,11 @@ window.SITE.caseStudies = [
     ],
     tools: ['Meta Business Suite', 'Meta Ads Manager', 'Content Calendars', 'Reels', 'Sony Alpha A7 III', 'Canon EOS R6', 'DJI Air 3S', 'DaVinci Resolve', 'Lightroom Classic', 'Premiere Pro', 'Photoshop'],
     links: [
-      // Each brand's social pages (paste the URLs, then run `npm run build`):
-      // { label: 'Peak Moments on Facebook', url: 'https://www.facebook.com/…', icon: 'fab fa-facebook-f' },
+      { label: 'Peak Moments on Facebook', url: 'https://www.facebook.com/share/19XqDmuTPo/', icon: 'fab fa-facebook-f' },
+      { label: 'Peak Moments by Rumesh on Facebook', url: 'https://www.facebook.com/share/1FDwctXzwP/', icon: 'fab fa-facebook-f' },
+      { label: 'I Like Media on Facebook', url: 'https://www.facebook.com/share/1GCR9MVoSr/', icon: 'fab fa-facebook-f' },
+      // Instagram slots (paste the URLs, then run `npm run build`):
       // { label: 'Peak Moments on Instagram', url: 'https://www.instagram.com/…', icon: 'fab fa-instagram' },
-      // { label: 'Peak Moments by Rumesh on Instagram', url: 'https://www.instagram.com/…', icon: 'fab fa-instagram' },
-      // { label: 'I Like Media on Facebook', url: 'https://www.facebook.com/…', icon: 'fab fa-facebook-f' },
       { label: 'peakmomentslifestyle.com', url: 'https://peakmomentslifestyle.com' },
       { label: 'peakmomentsbyrumesh.com', url: 'https://www.peakmomentsbyrumesh.com' },
       { label: 'ilikemediacorporate.com', url: 'https://ilikemediacorporate.com' },
@@ -193,8 +192,7 @@ window.SITE.caseStudies = [
     ],
     tools: ['Social Media Management', 'Meta Business Suite', 'Google Business Profile', 'Reels', 'Brand Identity', 'React', 'Tailwind CSS', 'SEO'],
     links: [
-      // The guest house's social pages (paste the URLs, then run `npm run build`):
-      // { label: 'Facebook page', url: 'https://www.facebook.com/…', icon: 'fab fa-facebook-f' },
+      { label: 'Tranquil Rest on Facebook', url: 'https://www.facebook.com/share/1CTkrs3Ykq/', icon: 'fab fa-facebook-f' },
       // { label: 'Instagram', url: 'https://www.instagram.com/…', icon: 'fab fa-instagram' },
       { label: 'tranquil-rest.vercel.app', url: 'https://tranquil-rest.vercel.app/' },
     ],
@@ -241,8 +239,7 @@ window.SITE.caseStudies = [
     ],
     tools: ['Meta Business Suite', 'Meta Ads Manager', 'Reels', 'Videography', 'Giveaway Campaigns', 'Social Media Design', 'Brand Identity'],
     links: [
-      // The venue's social pages (paste the URLs, then run `npm run build`):
-      // { label: 'Facebook page', url: 'https://www.facebook.com/…', icon: 'fab fa-facebook-f' },
+      { label: 'Space Billiards on Facebook', url: 'https://www.facebook.com/share/1DLF7RGTYM/', icon: 'fab fa-facebook-f' },
       // { label: 'Instagram', url: 'https://www.instagram.com/…', icon: 'fab fa-instagram' },
     ],
   },
