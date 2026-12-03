@@ -13,7 +13,7 @@ window.SITE.profile = {
   headline: 'Social Media Strategist & Visual Creator',
   tagline: 'I plan the strategy, shoot the content and build the page it lands on.',
   summary:
-    'I plan social media strategy, then shoot, edit and design the content myself, and build the website when a brand needs one.',
+    'I manage Facebook and Instagram and run Meta Ads that turn local audiences into WhatsApp and Messenger enquiries, and I shoot, edit and design the content myself.',
   cv: 'MYCV.pdf',
   // Search engines (scripts/seo.mjs builds every page's metadata from this)
   seo: {
@@ -21,8 +21,8 @@ window.SITE.profile = {
     familyName: 'Rathnayaka',
     alternateNames: ['W.S.R. Rathnayaka', 'Shavindu Rashmika Rathnayaka', 'Weerasooriyage Shavindu Rashmika Rathnayaka'],
     knowsAbout: [
-      'Social Media Strategy', 'Content Creation', 'Meta Ads', 'Photography',
-      'Videography', 'Brand Identity', 'Graphic Design', 'Web Development',
+      'Social Media Management', 'Meta Ads', 'Meta Business Suite', 'Social Media Strategy',
+      'Content Creation', 'Photography', 'Videography', 'Brand Identity', 'Graphic Design', 'Web Development',
     ],
     // Paste the content="…" value from Google Search Console / Bing Webmaster
     // Tools (HTML tag method), then run `npm run build`.
@@ -40,16 +40,18 @@ window.SITE.profile = {
     { label: 'Instagram', icon: 'fab fa-instagram', url: 'https://www.instagram.com/_shavi.boy_/' },
     { label: 'GitHub', icon: 'fab fa-github', url: 'https://github.com/ShavinduR' },
   ],
+  // Skills by area, strongest first. (Data only: the visible skill cards live in
+  // experience.js → expertise, and the hero chips in index.html.)
   stack: {
-    core: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Socket.IO'],
+    social: ['Social Media Management', 'Content Calendars', 'Community & Inbox Management', 'Sinhala & English Copywriting'],
+    metaAds: ['Meta Ads Manager', 'Meta Business Suite', 'Messenger & WhatsApp Lead Funnels', 'Audience Targeting', 'Giveaway Campaigns'],
+    content: ['Photography', 'Reels & Short-form Video', 'Editing & Colour Grading', 'Graphic Design', 'Brand Identity'],
+    creativeTools: ['Photoshop', 'Lightroom Classic', 'Premiere Pro', 'DaVinci Resolve', 'CapCut', 'Canva'],
+    // Honest level: working knowledge, not a specialty.
+    foundational: ['Google Ads (foundational)', 'SEO basics'],
+    web: ['UI/UX Design', 'React', 'Tailwind CSS', 'Node.js', 'Express.js', 'MongoDB', 'Socket.IO'],
     mobile: ['React Native', 'Expo'],
-    cloud: ['Render', 'Vercel', 'Cloudflare R2'],
-    creative: [
-      'Digital Media Strategy',
-      'UI/UX Design',
-      'Event Photography & Videography',
-      '3D Modeling & Procedural Animation (Autodesk Maya)',
-    ],
+    cloud: ['Vercel', 'Render', 'Cloudflare R2'],
   },
 };
 

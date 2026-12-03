@@ -78,6 +78,7 @@ window.RENDER = (function () {
     const results = UI.publishedResults(cs);
     const has = (src) => Boolean((SITE.images || {})[src]);
     const gallery = (cs.gallery || []).filter((g) => has(g.src));
+    const links = (cs.links || []).filter((l) => l && String(l.url || '').trim()); // empty slots stay hidden
     const facts = [['Client', cs.client], ['Role', cs.role], ['Timeframe', cs.timeframe], ['Channels', cs.channels]]
       .filter(([, v]) => v);
     const figure = (g, sizes) => `
@@ -130,11 +131,11 @@ window.RENDER = (function () {
         <h2 class="group-label mb-5">Tools &amp; skills</h2>
         <ul class="flex flex-wrap gap-2">${cs.tools.map((t) => `<li class="chip">${esc(t)}</li>`).join('')}</ul>
       </div>` : ''}
-      ${(cs.links || []).length ? `<div>
+      ${links.length ? `<div>
         <h2 class="group-label mb-5">See it live</h2>
-        <ul class="flex flex-wrap gap-2">${cs.links.map((l) => `
+        <ul class="flex flex-wrap gap-2">${links.map((l) => `
           <li><a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost !py-2.5 !px-4 text-xs">
-            ${esc(l.label)} <i class="fa-solid fa-arrow-up-right-from-square text-accent" aria-hidden="true"></i><span class="sr-only"> (opens in a new tab)</span>
+            ${l.icon ? `<i class="${esc(l.icon)}" aria-hidden="true"></i> ` : ''}${esc(l.label)} <i class="fa-solid fa-arrow-up-right-from-square text-accent" aria-hidden="true"></i><span class="sr-only"> (opens in a new tab)</span>
           </a></li>`).join('')}</ul>
       </div>` : ''}
     </section>

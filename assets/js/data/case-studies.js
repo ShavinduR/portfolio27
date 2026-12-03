@@ -35,7 +35,13 @@
  *   quote       { text, name, role } optional client testimonial
  *   gallery     [{ src, alt, title, fit? }]  images not uploaded yet are skipped
  *   tools       [string]
- *   links       [{ label, url }]     live pages
+ *   links       [{ label, url, icon? }]  live pages and the client's social profiles
+ *               (entries with an empty url are skipped; icon e.g. 'fab fa-instagram')
+ *
+ * Images: point `logo`, `cover` and `gallery` at the paths you'll upload to.
+ * Anything not uploaded yet is skipped automatically (a text tile replaces a
+ * missing logo), so a case study can go live before every image is ready.
+ * After adding images run `npm run images` (WebP + sizes), then `npm run build`.
  *
  * The wording below is a first draft from the CV and gallery notes: read it
  * through and correct anything that isn't exactly how it happened.
@@ -44,16 +50,67 @@ window.SITE = window.SITE || {};
 
 window.SITE.caseStudies = [
   {
+    slug: 'madu-fashion',
+    metaDescription: 'Case study: Facebook and Instagram management, Sinhala content and Meta Ads campaigns driving WhatsApp and Messenger enquiries for Madu Fashion, Panadura.',
+    title: 'Madu Fashion',
+    kicker: 'Fashion retail — Social media & Meta Ads',
+    summary:
+      'Facebook and Instagram management, Sinhala content and Meta Ads campaigns for a Panadura fashion store, turning local parents and casual-wear buyers into direct WhatsApp and Messenger enquiries.',
+    client: 'Madu Fashion, Panadura',
+    role: 'Social Media Manager, Content Creator & Meta Ads',
+    timeframe: '', // e.g. 'Jan 2026 — Present' (hidden until filled in)
+    channels: 'Facebook · Instagram · Meta Ads Manager',
+    hue: 330,
+    // Upload the shop's logo here (a PNG/JPG is fine: `npm run images` converts it).
+    logo: { src: 'assets/img/clients/madu-fashion-logo.webp' },
+    // Best single image for the top of the page: a strong ad creative or product shoot.
+    cover: {
+      src: 'assets/img/case-studies/madu-fashion/cover.webp',
+      alt: 'Madu Fashion kids’ wear social media creative',
+    },
+    problem:
+      'A local fashion store selling kids’ wear (ages 1–6) and adult T-shirts that needed consistent social visibility and targeted local reach, to turn parents and casual-wear buyers in and around Panadura into direct enquiries.',
+    actions: [
+      'Managed Facebook and Instagram publishing through Meta Business Suite on a regular content calendar, and handled the community inbox so every comment and message got a reply.',
+      'Wrote persuasive Sinhala copy and designed product creatives for kids’ clothing (ages 1–6) and adult T-shirts, built to stop the scroll and answer buyers’ questions up front.',
+      'Planned, launched and optimised Meta Ads Manager campaigns targeting local parents and casual-wear buyers, with messaging objectives that sent people straight to WhatsApp and Messenger.',
+      'Turned ad clicks into conversations: a short Messenger and WhatsApp enquiry flow with quick replies for sizes, prices and delivery.',
+    ],
+    results: [
+      { value: '', label: 'Ad reach', todo: true },
+      { value: '', label: 'Message inquiries', todo: true },
+      { value: '', label: 'Follower growth', todo: true },
+    ],
+    outcome:
+      'Madu Fashion now posts consistently on Facebook and Instagram, and its Meta campaigns bring local buyers straight into WhatsApp and Messenger conversations, with the copy, creatives and ads handled by one person.',
+    // Upload to assets/img/case-studies/madu-fashion/ (any image not uploaded yet is skipped).
+    // Blur customer names and phone numbers in any inbox or Ads Manager screenshot.
+    gallery: [
+      { src: 'assets/img/case-studies/madu-fashion/post-1.webp', alt: 'Madu Fashion kids’ wear post with Sinhala copy', title: 'Kids’ wear post' },
+      { src: 'assets/img/case-studies/madu-fashion/post-2.webp', alt: 'Madu Fashion T-shirt product creative', title: 'T-shirt creative' },
+      { src: 'assets/img/case-studies/madu-fashion/ad-1.webp', alt: 'Madu Fashion Meta ad creative with a Send Message button', title: 'Meta ad creative' },
+      { src: 'assets/img/case-studies/madu-fashion/ad-2.webp', alt: 'Second Madu Fashion Meta ad variation', title: 'Ad variation' },
+      { src: 'assets/img/case-studies/madu-fashion/ads-manager.webp', alt: 'Meta Ads Manager campaign results for Madu Fashion (figures only)', title: 'Ads Manager results' },
+      { src: 'assets/img/case-studies/madu-fashion/inbox.webp', alt: 'Messenger enquiries from Madu Fashion ads, customer details blurred', title: 'Enquiries in the inbox' },
+    ],
+    tools: ['Meta Ads Manager', 'Meta Business Suite', 'Facebook', 'Instagram', 'Messenger & WhatsApp funnels', 'Sinhala Copywriting', 'Photoshop', 'Canva'],
+    links: [
+      // Paste the shop's page URLs, then run `npm run build`:
+      // { label: 'Facebook page', url: 'https://www.facebook.com/…', icon: 'fab fa-facebook-f' },
+      // { label: 'Instagram', url: 'https://www.instagram.com/…', icon: 'fab fa-instagram' },
+    ],
+  },
+  {
     slug: 'peak-moments-group',
     metaDescription: 'Case study: social media strategy, photography, video and three websites for the Peak Moments group of photography brands in Sri Lanka, by Shavindu Rashmika.',
     title: 'Peak Moments Group',
-    kicker: 'PM · PMR · ILM — Social media & content',
+    kicker: 'PM · PMR · ILM — Social media, reels & content',
     summary:
-      'Social media strategy and content production for a group of three photography brands, plus the three websites their content points to.',
+      'Social media management for a group of three photography brands: content calendars, reels from real shoots, enquiry-focused campaigns and the three websites the content points to.',
     client: 'Peak Moments, Peak Moments by Rumesh & I Like Media',
-    role: 'Social media strategy, content production & web',
+    role: 'Social media management, content production & web',
     timeframe: 'Dec 2025 — Aug 2026',
-    channels: 'Social media · 3 websites',
+    channels: 'Facebook · Instagram · 3 websites',
     hue: 38,
     logo: { src: 'assets/img/clients/peak-moments-logo-knockout.webp', knockout: true },
     cover: {
@@ -61,12 +118,15 @@ window.SITE.caseStudies = [
       alt: 'The Peak Moments website home page',
     },
     problem:
-      'Three photography brands under one roof, each with a different audience: lifestyle shoots, a personal wedding brand and corporate media. Each one needed its own voice on social media, without the group looking like three unrelated businesses or the workload tripling.',
+      'Three photography brands under one roof, each with a different audience: lifestyle shoots, a personal wedding brand and corporate media. Each needed its own voice and a steady stream of content on Facebook and Instagram, and a clear path from a post to a booking, without the group looking like three unrelated businesses or the workload tripling.',
+    // CONFIRM before publishing: the Meta Ads bullet below is phrased from your brief.
+    // Edit it to match exactly what you ran (boosted posts vs. Ads Manager campaigns).
     actions: [
-      'Planned the social media strategy and content for all three brands, giving each its own audience, tone and content mix.',
-      'Photographed and filmed boutique weddings and corporate events, then edited and colour-graded the work into posts and reels.',
+      'Managed Facebook and Instagram for all three brands on a shared content calendar, giving each its own audience, tone and content mix.',
+      'Photographed and filmed boutique weddings and corporate events, then edited and colour-graded the footage into reels, carousels and posts.',
+      'Promoted the best-performing work with Meta Ads, sending booking enquiries to Messenger and WhatsApp.',
       'Designed and built the three official websites, so social traffic lands on a page made to turn a visitor into a booking.',
-      'Kept one visual language across the group, so every channel reads as the same studio.',
+      'Kept one visual language across every channel, so all three brands read as the same studio.',
     ],
     results: [
       { value: '', label: 'Reach growth', todo: true },
@@ -74,14 +134,19 @@ window.SITE.caseStudies = [
       { value: '', label: 'Booking enquiries', todo: true },
     ],
     outcome:
-      'All three brands now run an active social presence and a website of their own, with the strategy, the shoots, the edits and the sites handled by one person.',
+      'All three brands now post regularly with content from real shoots, each with a website of its own, and the calendar, the shoots, the edits, the promotion and the sites are handled by one person.',
     gallery: [
       { src: 'assets/img/projects/peak-moments.webp', alt: 'Peak Moments website', title: 'Peak Moments — website' },
       { src: 'assets/img/projects/peak-moments-by-rumesh.webp', alt: 'Peak Moments by Rumesh website', title: 'Peak Moments by Rumesh — website' },
       { src: 'assets/img/projects/i-like-media.webp', alt: 'I Like Media website', title: 'I Like Media — website' },
     ],
-    tools: ['Sony Alpha A7 III', 'Canon EOS R6', 'DJI Air 3S', 'DJI Ronin', 'DaVinci Resolve', 'Lightroom Classic', 'Premiere Pro', 'Photoshop'],
+    tools: ['Meta Business Suite', 'Meta Ads Manager', 'Content Calendars', 'Reels', 'Sony Alpha A7 III', 'Canon EOS R6', 'DJI Air 3S', 'DaVinci Resolve', 'Lightroom Classic', 'Premiere Pro', 'Photoshop'],
     links: [
+      // Each brand's social pages (paste the URLs, then run `npm run build`):
+      // { label: 'Peak Moments on Facebook', url: 'https://www.facebook.com/…', icon: 'fab fa-facebook-f' },
+      // { label: 'Peak Moments on Instagram', url: 'https://www.instagram.com/…', icon: 'fab fa-instagram' },
+      // { label: 'Peak Moments by Rumesh on Instagram', url: 'https://www.instagram.com/…', icon: 'fab fa-instagram' },
+      // { label: 'I Like Media on Facebook', url: 'https://www.facebook.com/…', icon: 'fab fa-facebook-f' },
       { label: 'peakmomentslifestyle.com', url: 'https://peakmomentslifestyle.com' },
       { label: 'peakmomentsbyrumesh.com', url: 'https://www.peakmomentsbyrumesh.com' },
       { label: 'ilikemediacorporate.com', url: 'https://ilikemediacorporate.com' },
@@ -93,11 +158,11 @@ window.SITE.caseStudies = [
     title: 'Tranquil Rest',
     kicker: 'Riverside guest house — Full digital presence',
     summary:
-      'A complete digital rebuild for a riverside guest house in Kosnathota: a new brand, every social channel, a booking website and a custom room management and billing system.',
+      'A complete digital rebuild for a riverside guest house in Kosnathota: a new brand, Facebook, Instagram and Google Business Profile, a direct-booking website and a custom room management and billing system.',
     client: 'Tranquil Rest, Kosnathota',
-    role: 'Rebrand, social media, website & PMS',
+    role: 'Rebrand, social media management, website & PMS',
     timeframe: '',
-    channels: 'All social channels (except YouTube) · Website',
+    channels: 'Facebook, Instagram & Google Business Profile · Website',
     hue: 150,
     logo: { src: 'assets/img/clients/tranquil-rest-logo-strip.webp' },
     cover: {
@@ -108,7 +173,7 @@ window.SITE.caseStudies = [
       'A guest house in a beautiful riverside setting, but with no consistent brand and no direct way for guests to discover it online and book without going through a middleman.',
     actions: [
       'Rebranded the guest house: a river-inspired logo and mark, a green-and-yellow palette, and visiting cards with a dual Call / WhatsApp layout.',
-      'Set up and ran its social media channels (everything except YouTube) with one consistent look and regular content.',
+      'Set up and managed Facebook, Instagram and Google Business Profile on a content calendar: room and river reels, photo posts and replies to every enquiry, all in one consistent look.',
       'Designed and built a booking website with direct WhatsApp booking, so guests skip third-party booking fees.',
       'Optimised the site for search, reaching a perfect Lighthouse SEO score.',
     ],
@@ -129,20 +194,25 @@ window.SITE.caseStudies = [
       { src: 'assets/img/branding/tranquil-rest/tranquil-rest-visiting-card-back.webp', alt: 'Tranquil Rest visiting card, back', title: 'Visiting card — back', fit: 'contain' },
       { src: 'assets/img/branding/tranquil-rest/tranquil-rest-brand-mockup.webp', alt: 'Tranquil Rest brand applied to stationery', title: 'Brand in use' },
     ],
-    tools: ['Brand Identity', 'Social Media Management', 'React', 'Tailwind CSS', 'SEO', 'Vercel'],
-    links: [{ label: 'tranquil-rest.vercel.app', url: 'https://tranquil-rest.vercel.app/' }],
+    tools: ['Social Media Management', 'Meta Business Suite', 'Google Business Profile', 'Reels', 'Brand Identity', 'React', 'Tailwind CSS', 'SEO'],
+    links: [
+      // The guest house's social pages (paste the URLs, then run `npm run build`):
+      // { label: 'Facebook page', url: 'https://www.facebook.com/…', icon: 'fab fa-facebook-f' },
+      // { label: 'Instagram', url: 'https://www.instagram.com/…', icon: 'fab fa-instagram' },
+      { label: 'tranquil-rest.vercel.app', url: 'https://tranquil-rest.vercel.app/' },
+    ],
   },
   {
     slug: 'space-billiards',
     metaDescription: 'Case study: brand identity, social media content, highlight reels and giveaway campaigns for a billiards venue in Sri Lanka, by Shavindu Rashmika.',
     title: 'Space Billiards',
-    kicker: 'Billiards venue — Social media, content & campaigns',
+    kicker: 'Billiards venue — Social media, reels & giveaway campaigns',
     summary:
-      'Brand identity, social media content and campaigns for a billiards venue: promotional creatives, 9-ball match-highlight reels and giveaways.',
+      'Social media management and campaigns for a billiards venue: a content calendar, 9-ball match-highlight reels, promotional creatives and giveaway funnels that bring players through the door.',
     client: 'Space Billiards',
-    role: 'Brand, social media, content & campaigns',
+    role: 'Social media management, content, campaigns & brand',
     timeframe: '',
-    channels: 'Social media',
+    channels: 'Facebook · Instagram',
     hue: 220,
     logo: { src: 'assets/img/clients/space-billiards-logo-strip.webp' },
     cover: {
@@ -152,11 +222,13 @@ window.SITE.caseStudies = [
     },
     problem:
       'A billiards venue that needed more than a page posting opening hours: a social presence that gave people a reason to follow, share and come in to play.',
+    // CONFIRM before publishing: the Meta Ads part of the giveaway bullet is phrased
+    // from your brief. Edit it to match what you ran (boosted posts vs. Ads Manager).
     actions: [
-      'Designed the player-silhouette logo and carried it through every creative, so the venue is recognisable at a glance.',
-      'Produced promotional creatives and brand visuals for a regular posting schedule.',
+      'Managed Facebook and Instagram on a weekly content calendar, mixing promos, match highlights and community posts.',
       'Filmed and edited 9-ball match-highlight reels that show the venue in action.',
-      'Ran interactive giveaways to grow the audience and bring new players through the door.',
+      'Ran giveaway campaigns as a funnel (follow, share, tag a friend, visit to play) and amplified them with Meta Ads to reach new local players.',
+      'Designed the player-silhouette logo and carried it through every creative, so the venue is recognisable at a glance.',
     ],
     results: [
       { value: '', label: 'Follower growth', todo: true },
@@ -164,7 +236,7 @@ window.SITE.caseStudies = [
       { value: '', label: 'Giveaway entries', todo: true },
     ],
     outcome:
-      'The venue now posts with one consistent identity across promos, reels and giveaways, all of it planned, shot and designed by me.',
+      'The venue now posts on a steady calendar with one consistent identity across promos, reels and giveaways, all of it planned, shot, designed and promoted by me.',
     gallery: [
       { src: 'assets/img/branding/space-billiards/space-billiards-logo.webp', alt: 'Space Billiards logo', title: 'Logo', fit: 'contain' },
       { src: 'assets/img/branding/space-billiards/space-billiards-promo-1.webp', alt: 'Space Billiards promotional creative', title: 'Promotional creative' },
@@ -172,8 +244,12 @@ window.SITE.caseStudies = [
       { src: 'assets/img/branding/space-billiards/space-billiards-reel-cover-1.webp', alt: 'Cover frame from a 9-ball match highlights reel', title: '9-ball match highlights' },
       { src: 'assets/img/branding/space-billiards/space-billiards-giveaway-1.webp', alt: 'Space Billiards giveaway post', title: 'Social media giveaway' },
     ],
-    tools: ['Brand Identity', 'Social Media Design', 'Videography', 'Reels', 'Campaigns & Giveaways'],
-    links: [],
+    tools: ['Meta Business Suite', 'Meta Ads Manager', 'Reels', 'Videography', 'Giveaway Campaigns', 'Social Media Design', 'Brand Identity'],
+    links: [
+      // The venue's social pages (paste the URLs, then run `npm run build`):
+      // { label: 'Facebook page', url: 'https://www.facebook.com/…', icon: 'fab fa-facebook-f' },
+      // { label: 'Instagram', url: 'https://www.instagram.com/…', icon: 'fab fa-instagram' },
+    ],
   },
 ];
 

@@ -173,7 +173,7 @@ await generate({
       imageSrc: cover && cover.src, imageAlt: cover ? cover.alt : DEFAULT_IMAGE.alt,
       about: { '@type': 'Organization', name: cs.client },
       keywords: cs.tools,
-      sameAs: (cs.links || []).map((l) => l.url),
+      sameAs: (cs.links || []).map((l) => l && l.url).filter(Boolean),
       lastmod: csDate,
       images: [cs.cover, ...shown].filter((x) => x && imgDims(x.src)).map((x) => x.src),
     };
@@ -233,6 +233,16 @@ const todos = [];
 for (const c of SITE.caseStudies) {
   for (const r of c.results || []) if (r.todo || !String(r.value || '').trim()) todos.push(`${c.title} → ${r.label}`);
   if (!c.timeframe) todos.push(`${c.title} → timeframe (hidden until filled in)`);
+}
+// Images a case study points at that haven't been uploaded yet (skipped on the site until they are).
+const missing = [];
+for (const c of SITE.caseStudies) {
+  const refs = [c.logo && c.logo.src, c.cover && c.cover.src, ...(c.gallery || []).map((g) => g.src)].filter(Boolean);
+  for (const src of [...new Set(refs)]) if (!imgDims(src)) missing.push(`${c.title} → ${src}`);
+}
+if (missing.length) {
+  console.warn(`\n⚠  ${missing.length} case-study image(s) not uploaded yet (add them, then run \`npm run images\`):`);
+  missing.forEach((m) => console.warn(`   • ${m}`));
 }
 if (todos.length) {
   console.warn(`\n⚠  ${todos.length} case-study placeholder(s) to fill in (assets/js/data/case-studies.js):`);
