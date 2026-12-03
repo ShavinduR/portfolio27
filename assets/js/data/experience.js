@@ -13,10 +13,10 @@ window.SITE.experience = [
     period: '2021 — Present',
     current: true,
     points: [
-      'Manage Facebook and Instagram for retail, hospitality and leisure brands through Meta Business Suite: content calendars, scheduling and the community inbox.',
-      'Plan and optimise Meta Ads Manager campaigns with messaging objectives that send local buyers straight into Messenger and WhatsApp enquiry funnels.',
-      'Write Sinhala and English copy, and shoot, edit and design the posts, reels and ad creatives myself.',
-      'Run giveaway and promotion campaigns to grow followers and bring customers through the door.',
+      'Manage Facebook and Instagram for retail, hospitality and leisure brands in Meta Business Suite: the content calendar, scheduling and the community inbox.',
+      'Plan and optimise campaigns in Meta Ads Manager, using messaging objectives that send local buyers straight to Messenger and WhatsApp.',
+      'Write the copy in Sinhala and English, and shoot, edit and design the posts, reels and ad creatives myself.',
+      'Run giveaways and promotions to grow followers and get customers through the door.',
     ],
     tags: ['Meta Ads Manager', 'Meta Business Suite', 'Messenger & WhatsApp Funnels', 'Content Calendars', 'Sinhala Copywriting', 'Reels', 'Photography', 'Graphic Design'],
     links: [
@@ -31,7 +31,7 @@ window.SITE.experience = [
     points: [
       'Managed Facebook and Instagram for three photography brands (Peak Moments, Peak Moments by Rumesh and I Like Media) on a shared content calendar.',
       'Photographed and filmed boutique weddings and corporate events, then edited them into reels, carousels and posts.',
-      'Designed and built all three official brand websites, so social traffic lands on a page made for booking enquiries.',
+      'Designed and built the three brands’ official websites, where visitors from social media can send a booking enquiry.',
     ],
     tags: [
       'Sony Alpha A7 III', 'Canon EOS R6', 'DJI Air 3S', 'DJI Ronin',
@@ -47,7 +47,7 @@ window.SITE.experience = [
     orgDetail: 'Pallebedda',
     period: '2020 — 2021',
     points: [
-      'Supported daily banking operations and improved workflow efficiency using digital tools.',
+      'Handled daily branch work and used digital tools to make routine tasks faster.',
     ],
     tags: ['Operations', 'Customer Service'],
   },
@@ -66,7 +66,7 @@ window.SITE.expertise = [
   {
     title: 'Social Media & Meta Ads',
     icon: 'fa-solid fa-bullhorn',
-    summary: 'Facebook and Instagram management, plus Meta Ads campaigns that turn reach into WhatsApp and Messenger enquiries.',
+    summary: 'I run Facebook and Instagram pages, and Meta Ads campaigns that turn reach into WhatsApp and Messenger enquiries.',
     items: ['Social Media Management', 'Meta Ads Manager', 'Meta Business Suite', 'Content Calendars', 'Messenger & WhatsApp Funnels', 'Giveaway Campaigns', 'Google Ads (foundational)'],
   },
   {
@@ -78,7 +78,7 @@ window.SITE.expertise = [
   {
     title: 'Design & Brand Identity',
     icon: 'fa-solid fa-pen-nib',
-    summary: 'Logos, brand systems and social creatives that make every post look like the same brand.',
+    summary: 'Logos, brand systems and social creatives that keep every post looking like one brand.',
     items: ['Brand Identity', 'Logo Design', 'Social Media Design', 'Print & Merch'],
   },
   {

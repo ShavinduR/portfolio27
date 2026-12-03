@@ -51,11 +51,11 @@ window.SITE = window.SITE || {};
 window.SITE.caseStudies = [
   {
     slug: 'madu-fashion',
-    metaDescription: 'Case study: Facebook and Instagram management, Sinhala content and Meta Ads campaigns driving WhatsApp and Messenger enquiries for Madu Fashion, Panadura.',
+    metaDescription: 'How I managed Facebook and Instagram and ran Meta Ads for Madu Fashion in Panadura, with Sinhala content that brings in WhatsApp and Messenger enquiries.',
     title: 'Madu Fashion',
     kicker: 'Fashion retail — Social media & Meta Ads',
     summary:
-      'Facebook and Instagram management, Sinhala content and Meta Ads campaigns for a Panadura fashion store, turning local parents and casual-wear buyers into direct WhatsApp and Messenger enquiries.',
+      'I managed Facebook, Instagram and Meta Ads for a fashion store in Panadura, writing the content in Sinhala and turning local parents and casual-wear buyers into WhatsApp and Messenger enquiries.',
     client: 'Madu Fashion, Panadura',
     role: 'Social Media Manager, Content Creator & Meta Ads',
     timeframe: '', // e.g. 'Jan 2026 — Present' (hidden until filled in)
@@ -69,12 +69,12 @@ window.SITE.caseStudies = [
       alt: 'Madu Fashion kids’ wear social media creative',
     },
     problem:
-      'A local fashion store selling kids’ wear (ages 1–6) and adult T-shirts that needed consistent social visibility and targeted local reach, to turn parents and casual-wear buyers in and around Panadura into direct enquiries.',
+      'Madu Fashion sells kids’ wear (ages 1–6) and adult T-shirts in Panadura. It needed to show up consistently on social media and reach the right local people, so that parents and casual-wear buyers would message the shop directly.',
     actions: [
-      'Managed Facebook and Instagram publishing through Meta Business Suite on a regular content calendar, and handled the community inbox so every comment and message got a reply.',
-      'Wrote persuasive Sinhala copy and designed product creatives for kids’ clothing (ages 1–6) and adult T-shirts, built to stop the scroll and answer buyers’ questions up front.',
-      'Planned, launched and optimised Meta Ads Manager campaigns targeting local parents and casual-wear buyers, with messaging objectives that sent people straight to WhatsApp and Messenger.',
-      'Turned ad clicks into conversations: a short Messenger and WhatsApp enquiry flow with quick replies for sizes, prices and delivery.',
+      'Managed Facebook and Instagram publishing in Meta Business Suite on a regular content calendar, and looked after the inbox, replying to comments and messages.',
+      'Wrote Sinhala sales copy and designed product creatives for the kids’ clothing (ages 1–6) and T-shirts, answering buyers’ usual questions in the post itself.',
+      'Planned, launched and optimised campaigns in Meta Ads Manager aimed at local parents and casual-wear buyers, using messaging objectives that sent people straight to WhatsApp and Messenger.',
+      'Set up a short enquiry flow in Messenger and WhatsApp, with quick replies for sizes, prices and delivery.',
     ],
     results: [
       { value: '', label: 'Ad reach', todo: true },
@@ -82,7 +82,7 @@ window.SITE.caseStudies = [
       { value: '', label: 'Follower growth', todo: true },
     ],
     outcome:
-      'Madu Fashion now posts consistently on Facebook and Instagram, and its Meta campaigns bring local buyers straight into WhatsApp and Messenger conversations, with the copy, creatives and ads handled by one person.',
+      'Madu Fashion now posts regularly on Facebook and Instagram, and its Meta campaigns bring local buyers into WhatsApp and Messenger conversations. I wrote the copy, made the creatives and ran the ads.',
     // Upload to assets/img/case-studies/madu-fashion/ (any image not uploaded yet is skipped).
     // Blur customer names and phone numbers in any inbox or Ads Manager screenshot.
     gallery: [
@@ -102,11 +102,11 @@ window.SITE.caseStudies = [
   },
   {
     slug: 'peak-moments-group',
-    metaDescription: 'Case study: social media strategy, photography, video and three websites for the Peak Moments group of photography brands in Sri Lanka, by Shavindu Rashmika.',
+    metaDescription: 'How I managed social media, shot reels and photos, and built three websites for the Peak Moments group of photography brands in Sri Lanka.',
     title: 'Peak Moments Group',
     kicker: 'PM · PMR · ILM — Social media, reels & content',
     summary:
-      'Social media management for a group of three photography brands: content calendars, reels from real shoots, enquiry-focused campaigns and the three websites the content points to.',
+      'I managed social media for three photography brands: the content calendar, reels from the brands’ own shoots, campaigns aimed at enquiries, and the websites the posts point to.',
     client: 'Peak Moments, Peak Moments by Rumesh & I Like Media',
     role: 'Social media management, content production & web',
     timeframe: 'Dec 2025 — Aug 2026',
@@ -118,15 +118,15 @@ window.SITE.caseStudies = [
       alt: 'The Peak Moments website home page',
     },
     problem:
-      'Three photography brands under one roof, each with a different audience: lifestyle shoots, a personal wedding brand and corporate media. Each needed its own voice and a steady stream of content on Facebook and Instagram, and a clear path from a post to a booking, without the group looking like three unrelated businesses or the workload tripling.',
+      'Three photography brands under one roof, each with its own audience: lifestyle shoots, a personal wedding brand and corporate media. Each needed its own voice, a steady flow of Facebook and Instagram content and a clear path from post to booking, without the group looking like three unrelated businesses or tripling the workload.',
     // CONFIRM before publishing: the Meta Ads bullet below is phrased from your brief.
     // Edit it to match exactly what you ran (boosted posts vs. Ads Manager campaigns).
     actions: [
-      'Managed Facebook and Instagram for all three brands on a shared content calendar, giving each its own audience, tone and content mix.',
+      'Ran Facebook and Instagram for all three brands from one shared content calendar, with a different audience, tone and content mix for each.',
       'Photographed and filmed boutique weddings and corporate events, then edited and colour-graded the footage into reels, carousels and posts.',
       'Promoted the best-performing work with Meta Ads, sending booking enquiries to Messenger and WhatsApp.',
-      'Designed and built the three official websites, so social traffic lands on a page made to turn a visitor into a booking.',
-      'Kept one visual language across every channel, so all three brands read as the same studio.',
+      'Designed and built the three official websites, each made to turn visitors from social media into bookings.',
+      'Kept one visual style across every channel, so the three brands look like one studio.',
     ],
     results: [
       { value: '', label: 'Reach growth', todo: true },
@@ -134,7 +134,7 @@ window.SITE.caseStudies = [
       { value: '', label: 'Booking enquiries', todo: true },
     ],
     outcome:
-      'All three brands now post regularly with content from real shoots, each with a website of its own, and the calendar, the shoots, the edits, the promotion and the sites are handled by one person.',
+      'All three brands now post regularly with content from their own shoots, and each has its own website. The calendar, shoots, edits, promotion and sites were all my work.',
     gallery: [
       { src: 'assets/img/projects/peak-moments.webp', alt: 'Peak Moments website', title: 'Peak Moments — website' },
       { src: 'assets/img/projects/peak-moments-by-rumesh.webp', alt: 'Peak Moments by Rumesh website', title: 'Peak Moments by Rumesh — website' },
@@ -154,11 +154,11 @@ window.SITE.caseStudies = [
   },
   {
     slug: 'tranquil-rest',
-    metaDescription: 'Case study: rebranding a riverside guest house in Kosnathota, Sri Lanka, with new social media, a direct-booking website and a custom room and billing system.',
+    metaDescription: 'How I rebranded a riverside guest house in Kosnathota, Sri Lanka: new social media, a direct-booking website and a custom room and billing system.',
     title: 'Tranquil Rest',
     kicker: 'Riverside guest house — Full digital presence',
     summary:
-      'A complete digital rebuild for a riverside guest house in Kosnathota: a new brand, Facebook, Instagram and Google Business Profile, a direct-booking website and a custom room management and billing system.',
+      'I rebuilt a riverside guest house’s whole online presence in Kosnathota: a new brand, Facebook, Instagram and Google Business Profile, a direct-booking website, and a custom room management and billing system.',
     client: 'Tranquil Rest, Kosnathota',
     role: 'Rebrand, social media management, website & PMS',
     timeframe: '',
@@ -170,12 +170,12 @@ window.SITE.caseStudies = [
       alt: 'The Tranquil Rest booking website',
     },
     problem:
-      'A guest house in a beautiful riverside setting, but with no consistent brand and no direct way for guests to discover it online and book without going through a middleman.',
+      'The guest house sits in a beautiful riverside spot, but it had no consistent brand, and guests had no direct way to find it online and book without a middleman.',
     actions: [
-      'Rebranded the guest house: a river-inspired logo and mark, a green-and-yellow palette, and visiting cards with a dual Call / WhatsApp layout.',
-      'Set up and managed Facebook, Instagram and Google Business Profile on a content calendar: room and river reels, photo posts and replies to every enquiry, all in one consistent look.',
-      'Designed and built a booking website with direct WhatsApp booking, so guests skip third-party booking fees.',
-      'Optimised the site for search, reaching a perfect Lighthouse SEO score.',
+      'Rebranded the guest house with a river-inspired logo and mark, a green-and-yellow palette, and visiting cards that show both Call and WhatsApp.',
+      'Set up Facebook, Instagram and Google Business Profile and ran them from a content calendar: reels of the rooms and the river, photo posts, and replies to every enquiry, all in the same look.',
+      'Designed and built a website where guests book directly on WhatsApp, with no third-party booking fees.',
+      'Optimised the site for search: it scores 100/100 for SEO on Lighthouse.',
     ],
     results: [
       { value: '100/100', label: 'Lighthouse SEO score' },
@@ -186,7 +186,7 @@ window.SITE.caseStudies = [
       'The guest house now has one recognisable brand, from the visiting card to the booking page, and guests can go from a social post to a confirmed booking without a middleman.',
     bonus: {
       title: 'Beyond the brief: a room management & billing system',
-      text: 'I also built a custom property management system (PMS) to handle rooms, bookings and billing. The same person who plans the posts can build the tools that run behind them.',
+      text: 'I also built a custom property management system (PMS) that handles the guest house’s rooms, bookings and billing.',
     },
     gallery: [
       { src: 'assets/img/branding/tranquil-rest/tranquil-rest-logo.webp', alt: 'Tranquil Rest logo', title: 'Logo', fit: 'contain' },
@@ -208,7 +208,7 @@ window.SITE.caseStudies = [
     title: 'Space Billiards',
     kicker: 'Billiards venue — Social media, reels & giveaway campaigns',
     summary:
-      'Social media management and campaigns for a billiards venue: a content calendar, 9-ball match-highlight reels, promotional creatives and giveaway funnels that bring players through the door.',
+      'I managed social media for a billiards venue: a weekly content calendar, 9-ball highlight reels, promo creatives and giveaways that bring players through the door.',
     client: 'Space Billiards',
     role: 'Social media management, content, campaigns & brand',
     timeframe: '',
@@ -221,14 +221,14 @@ window.SITE.caseStudies = [
       fit: 'contain',
     },
     problem:
-      'A billiards venue that needed more than a page posting opening hours: a social presence that gave people a reason to follow, share and come in to play.',
+      'The venue needed more than a page that posted its opening hours. It needed to give people a reason to follow, share and come in to play.',
     // CONFIRM before publishing: the Meta Ads part of the giveaway bullet is phrased
     // from your brief. Edit it to match what you ran (boosted posts vs. Ads Manager).
     actions: [
       'Managed Facebook and Instagram on a weekly content calendar, mixing promos, match highlights and community posts.',
       'Filmed and edited 9-ball match-highlight reels that show the venue in action.',
-      'Ran giveaway campaigns as a funnel (follow, share, tag a friend, visit to play) and amplified them with Meta Ads to reach new local players.',
-      'Designed the player-silhouette logo and carried it through every creative, so the venue is recognisable at a glance.',
+      'Ran giveaways as a funnel (follow, share, tag a friend, then come in to play) and promoted them with Meta Ads to reach new local players.',
+      'Designed the player-silhouette logo and used it on every creative.',
     ],
     results: [
       { value: '', label: 'Follower growth', todo: true },
@@ -236,7 +236,7 @@ window.SITE.caseStudies = [
       { value: '', label: 'Giveaway entries', todo: true },
     ],
     outcome:
-      'The venue now posts on a steady calendar with one consistent identity across promos, reels and giveaways, all of it planned, shot, designed and promoted by me.',
+      'The venue now posts on a steady calendar, with the same look across promos, reels and giveaways. I planned, shot, designed and promoted all of it.',
     gallery: [
       { src: 'assets/img/branding/space-billiards/space-billiards-logo.webp', alt: 'Space Billiards logo', title: 'Logo', fit: 'contain' },
       { src: 'assets/img/branding/space-billiards/space-billiards-promo-1.webp', alt: 'Space Billiards promotional creative', title: 'Promotional creative' },

@@ -13,7 +13,7 @@ window.SITE.profile = {
   headline: 'Social Media Strategist & Visual Creator',
   tagline: 'I plan the strategy, shoot the content and build the page it lands on.',
   summary:
-    'I manage Facebook and Instagram and run Meta Ads that turn local audiences into WhatsApp and Messenger enquiries, and I shoot, edit and design the content myself.',
+    'I manage Facebook and Instagram, and run Meta Ads that turn local audiences into WhatsApp and Messenger enquiries. I shoot, edit and design the content myself.',
   cv: 'MYCV.pdf',
   // Search engines (scripts/seo.mjs builds every page's metadata from this)
   seo: {

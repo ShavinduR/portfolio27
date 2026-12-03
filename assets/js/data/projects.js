@@ -26,7 +26,7 @@ window.SITE.projects = [
     categories: ['client'],
     role: 'Design & Development',
     summary:
-      'A responsive portfolio website showcasing professional photography services — built to turn visitors into booked clients.',
+      'A responsive website for Peak Moments’ lifestyle photography in Sri Lanka, built to turn visitors into booked clients.',
     description:
       'The official home of Peak Moments. I designed and developed a responsive portfolio experience that puts the photography first, presenting services with clarity and guiding visitors toward enquiries — improving client acquisition for the studio.',
     highlights: [
@@ -47,7 +47,7 @@ window.SITE.projects = [
     categories: ['client'],
     role: 'UI/UX & Development',
     summary:
-      'A targeted web platform for a personal photography brand, with a UI/UX flow designed to streamline customer bookings.',
+      'A website for a personal wedding photography brand, with a booking flow designed to make enquiring quick and easy.',
     description:
       'A dedicated platform for the personal photography brand of Rumesh. The focus was UI/UX: a calm, editorial presentation of the work paired with a booking journey that removes friction for prospective clients.',
     highlights: [
@@ -68,7 +68,7 @@ window.SITE.projects = [
     categories: ['client'],
     role: 'Design & Development',
     summary:
-      'A dynamic website presenting commercial media and corporate photography services with a strong, credible brand voice.',
+      'A website for I Like Media’s commercial media and corporate photography services, with a credible, corporate feel.',
     description:
       'The digital platform for I Like Media, the commercial arm of the group. The site communicates corporate media and photography services with credibility, structured service content and a polished visual identity.',
     highlights: [
@@ -114,7 +114,7 @@ window.SITE.projects = [
     categories: ['fullstack', 'ecommerce', 'realtime'],
     role: 'Full-stack Engineering',
     summary:
-      'A centralised e-commerce marketplace and B2B reverse-auction platform with a visual garment configurator and real-time bidding.',
+      'A custom-apparel marketplace where buyers design garments in a visual configurator and suppliers compete for the order in a live reverse auction.',
     description:
       'CustomT brings custom apparel buyers and manufacturers into one marketplace. Buyers design garments in an interactive visual configurator, then suppliers compete in a live reverse auction. Supplier onboarding is protected by a KYB verification flow with documents stored on Cloudflare R2.',
     highlights: [
@@ -137,7 +137,7 @@ window.SITE.projects = [
     categories: ['mobile'],
     role: 'Personal project · Design & Development',
     summary:
-      'An offline-first personal finance planner that logs money in and out, carries balances forward, simulates debt payoff and understands Singlish and Sinhala quick-add.',
+      'An offline-first finance planner that tracks money in and out, carries balances forward, simulates debt payoff and understands Singlish and Sinhala quick-add.',
     description:
       'Money Manager (Mindset Finance Planner) turns a printed four-year financial planner into an installable app that does the arithmetic for you. You log income, savings, debt payments and bills each month; it carries the balance forward, ranks your spending, tracks debts with a payoff simulator and rolls everything up into a yearly summary. It works offline and keeps every byte on your device.',
     highlights: [
@@ -159,7 +159,7 @@ window.SITE.projects = [
     categories: ['fullstack', 'ecommerce'],
     role: 'Full-stack Engineering',
     summary:
-      'A premium children’s clothing store with WhatsApp checkout routing, database-backed inventory and a secure admin dashboard.',
+      'An online store for premium kids’ clothing, with checkout over WhatsApp, inventory kept in a database and a secure admin dashboard.',
     description:
       'KIDSLA is a premium children’s clothing e-commerce web app. Orders are routed straight into WhatsApp for a familiar, high-conversion checkout, while a secure admin dashboard manages a MongoDB-backed inventory.',
     highlights: [
@@ -180,7 +180,7 @@ window.SITE.projects = [
     categories: ['fullstack', 'realtime'],
     role: 'Full-stack Engineering',
     summary:
-      'A real-time, browser-based multiplayer Dam board game built for Sri Lankan players, with custom Sinhala UI reactions.',
+      'A real-time multiplayer version of the Dam board game for Sri Lankan players. It runs in the browser, and players can send each other Sinhala reactions.',
     description:
       'A web-based take on the traditional Dam board game, built for Sri Lankan players. Matches are played live over Socket.IO, and players express themselves with custom Sinhala reactions in the UI.',
     highlights: [
@@ -201,7 +201,7 @@ window.SITE.projects = [
     categories: ['ecommerce'],
     role: 'Personal project · Design & Development',
     summary:
-      'A dark, luxury storefront for natural Ceylon sapphires and fine jewellery from Ratnapura, with an interactive 3D ring viewer and WhatsApp-first buying.',
+      'A luxury storefront for natural Ceylon sapphires and fine jewellery from Ratnapura, with an interactive 3D ring viewer and buying over WhatsApp.',
     description:
       'An experimental project: FACET (formerly Gem City) is a concept storefront for hand-selected natural sapphires and fine jewellery from Sri Lanka’s City of Gems, aimed at buyers worldwide. I built the site as a premium, data-driven catalogue: every stone is one line of data that feeds the grid, search, product dialog, pre-filled WhatsApp message and SEO schema, while trust features such as live video viewing, lab reports and insured delivery answer an overseas buyer’s concerns up front.',
     highlights: [
