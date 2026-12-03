@@ -10,6 +10,8 @@
  *   grid      image grid                           { title?, variant: 'square'|'contain'|'product', items }
  *   masonry   natural-ratio photo wall             { items: [{ src, alt, title?, tag? }] }
  *   cta       closing call to action               { title, text, label, href }
+ * Mark self-initiated work (not a paying client) with `concept: true` on a `features`
+ * or `cases` item: it shows a "Concept project" badge.
  * Any image can set `fit: 'contain'` to show it whole on a white tile (logos);
  * add `tight: true` for wide artwork such as cards that should fill more of the tile.
  * Every image opens in the lightbox. An image that does not exist yet (not in
@@ -32,7 +34,7 @@ window.SITE.galleries = {
   logo: {
     title: 'Logo Design',
     eyebrow: 'Identity',
-    intro: 'Logos I’ve designed for a guest house, a billiards venue, online shops and a computer store, plus a few more concepts.',
+    intro: 'Logos I’ve designed for a guest house, a billiards venue and online shops, plus concept identities such as APEX.',
     blocks: [
       {
         type: 'features',
@@ -70,7 +72,8 @@ window.SITE.galleries = {
             alt: 'APEX Computers logo',
             title: 'APEX Computers',
             kicker: 'Tech & Hardware Branding',
-            text: "Apex Computers sells high-performance computers and accessories. The brand needed to look modern, fast and reliable, so I designed a sharp, geometric logo around the idea of an apex: the top of the range.",
+            concept: true,
+            text: 'A concept identity for a store selling high-performance computers and accessories. I wanted it to look modern, fast and reliable, so I designed a sharp, geometric logo around the idea of an apex: the top of the range.',
           },
         ],
       },
@@ -108,7 +111,7 @@ window.SITE.galleries = {
   branding: {
     title: 'Brand Identity',
     eyebrow: 'Visual identity',
-    intro: 'Full brand identities, from the logo to everywhere the brand shows up.',
+    intro: 'Full brand identities, from the logo to everywhere the brand shows up. Client work comes first, followed by concept projects.',
     blocks: [
       {
         type: 'cases',
@@ -187,7 +190,8 @@ window.SITE.galleries = {
           {
             name: 'APEX',
             kicker: 'Computer Store',
-            text: 'A bold identity for a modern computer store, built around speed, technology and reliability: a sharp geometric logo and a dark colour palette aimed at tech enthusiasts and professionals.',
+            concept: true,
+            text: 'A concept identity for a modern computer store, built around speed, technology and reliability: a sharp geometric logo and a dark colour palette aimed at tech enthusiasts and professionals.',
             hero: { src: 'assets/img/brand/apex/3.webp', alt: 'APEX brand identity — key visual' },
             images: [
               { src: 'assets/img/brand/apex/2.webp', alt: 'APEX brand identity — application 1' },
@@ -198,8 +202,9 @@ window.SITE.galleries = {
           },
           {
             name: 'Herba',
+            concept: true,
             kicker: 'Wellness Beverage Branding',
-            text: "Herba is a herbal drink rooted in traditional wellness. I used fresh greens and organic shapes to put its restorative ingredients first and make it feel fresh and healthy.",
+            text: "A concept identity for Herba, a herbal drink rooted in traditional wellness. I used fresh greens and organic shapes to put its restorative ingredients first and make it feel fresh and healthy.",
             hero: { src: 'assets/img/brand/herba/1.webp', alt: 'Herba brand identity — key visual' },
             images: [
               { src: 'assets/img/brand/herba/5.webp', alt: 'Herba brand identity — application 1' },
@@ -210,8 +215,9 @@ window.SITE.galleries = {
           },
           {
             name: 'Nature Glow',
+            concept: true,
             kicker: 'Organic Skincare Identity',
-            text: "Branding for Nature Glow, a herbal skincare line. I used a soft, natural palette and elegant type to show the products’ organic origin and gentle healing properties, with health-conscious buyers in mind.",
+            text: "A concept identity for Nature Glow, a herbal skincare line. I used a soft, natural palette and elegant type to show the products’ organic origin and gentle healing properties, with health-conscious buyers in mind.",
             hero: {
               src: 'assets/img/brand/nature-glow/3.webp',
               alt: 'Nature Glow brand identity — key visual',
@@ -233,8 +239,9 @@ window.SITE.galleries = {
           },
           {
             name: 'Salon Roo',
+            concept: true,
             kicker: 'Unisex Salon & Grooming',
-            text: "Salon Roo is a modern unisex salon. The branding is sleek and gender-neutral so it feels inclusive and professional, with sharp type and a refined colour scheme to match its high-quality grooming.",
+            text: "A concept identity for Salon Roo, a modern unisex salon. The branding is sleek and gender-neutral so it feels inclusive and professional, with sharp type and a refined colour scheme to match its high-quality grooming.",
             hero: { src: 'assets/img/brand/salon-roo/4.webp', alt: 'Salon Roo brand identity — key visual' },
             images: [
               { src: 'assets/img/brand/salon-roo/1.webp', alt: 'Salon Roo brand identity — application 1' },
@@ -245,8 +252,9 @@ window.SITE.galleries = {
           },
           {
             name: 'SS Cafe',
+            concept: true,
             kicker: 'Modern Coffee House Branding',
-            text: 'Branding for SS Cafe, a modern coffee house. Rich browns and clean lines mix rustic charm with a contemporary look, for a warm place to sit and talk.',
+            text: 'A concept identity for SS Cafe, a modern coffee house. Rich browns and clean lines mix rustic charm with a contemporary look, for a warm place to sit and talk.',
             hero: { src: 'assets/img/brand/ssccafe/8.webp', alt: 'SS Cafe brand identity — key visual' },
             images: [
               { src: 'assets/img/brand/ssccafe/1.webp', alt: 'SS Cafe brand identity — application 1' },

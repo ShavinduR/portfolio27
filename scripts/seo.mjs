@@ -24,13 +24,13 @@ export const PAGES = {
   'logo.html': {
     title: 'Logo Design Portfolio | Shavindu Rashmika, Sri Lanka',
     description:
-      'Logo and brand mark design by Shavindu Rashmika, a visual creator in Sri Lanka, for hospitality, retail, tech and leisure brands such as Tranquil Rest and APEX.',
+      'Logo and brand mark design by Shavindu Rashmika in Sri Lanka, for hospitality, retail and leisure brands such as Tranquil Rest and Space Billiards.',
     type: 'gallery', name: 'Logo Design',
   },
   'branding.html': {
     title: 'Brand Identity Design | Shavindu Rashmika, Sri Lanka',
     description:
-      'Brand identity projects by Shavindu Rashmika in Sri Lanka: logos, visiting cards and complete visual systems for Tranquil Rest, APEX, Herba, Salon Roo and more.',
+      'Brand identity work by Shavindu Rashmika in Sri Lanka: client identities for Tranquil Rest and Space Billiards, plus concept brands such as APEX and Herba.',
     type: 'gallery', name: 'Brand Identity Design',
   },
   'social.html': {

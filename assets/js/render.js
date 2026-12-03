@@ -263,6 +263,8 @@ window.RENDER = (function () {
       </button>`;
     };
     const blockTitle = (t) => (t ? `<p class="group-label mb-8">${esc(t)}</p>` : '');
+    // Self-initiated work, so visitors can tell it apart from paid client work.
+    const conceptBadge = (it) => (it.concept ? '<span class="badge-concept">Concept project</span>' : '');
 
     const blocks = {
       features: (b) => `
@@ -275,7 +277,7 @@ window.RENDER = (function () {
                 ${pic(it, 'w-full aspect-[4/3] object-contain p-8 md:p-12', 'g-frame g-frame-light', '(min-width: 768px) 50vw, 100vw')}
               </div>
               <div class="${i % 2 ? 'md:order-1' : ''}">
-                <span class="project-index">${UI.pad(i + 1)}</span>
+                <div class="flex flex-wrap items-center gap-3"><span class="project-index">${UI.pad(i + 1)}</span>${conceptBadge(it)}</div>
                 <p class="project-kicker !text-accent">${esc(it.kicker)}</p>
                 <h2 class="mt-3 font-heading font-bold text-3xl md:text-4xl tracking-tight">${esc(it.title)}</h2>
                 <p class="mt-5 text-muted leading-relaxed">${esc(it.text)}</p>
@@ -290,7 +292,7 @@ window.RENDER = (function () {
         <article class="g-case ${cls}" id="${esc(c.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}">
           <header class="flex flex-wrap items-end justify-between gap-4 mb-8">
             <div>
-              <span class="project-index">${UI.pad(i + 1)} / ${UI.pad(b.items.length)}</span>
+              <div class="flex flex-wrap items-center gap-3"><span class="project-index">${UI.pad(i + 1)} / ${UI.pad(b.items.length)}</span>${conceptBadge(c)}</div>
               <h2 class="mt-3 font-heading font-extrabold text-4xl md:text-5xl tracking-tight">${esc(c.name)}</h2>
             </div>
             <p class="project-kicker !mt-0 !text-accent">${esc(c.kicker)}</p>
