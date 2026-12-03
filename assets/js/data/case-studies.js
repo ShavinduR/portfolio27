@@ -43,8 +43,7 @@
  * missing logo), so a case study can go live before every image is ready.
  * After adding images run `npm run images` (WebP + sizes), then `npm run build`.
  *
- * The wording below is a first draft from the CV and gallery notes: read it
- * through and correct anything that isn't exactly how it happened.
+ * Wording reviewed and confirmed by Shavindu (Dec 2026).
  */
 window.SITE = window.SITE || {};
 
@@ -53,7 +52,7 @@ window.SITE.caseStudies = [
     slug: 'madu-fashion',
     metaDescription: 'How I managed Facebook and Instagram and ran Meta Ads for Madu Fashion in Panadura, with Sinhala content that brings in WhatsApp and Messenger enquiries.',
     title: 'Madu Fashion',
-    kicker: 'Fashion retail — Social media & Meta Ads',
+    kicker: 'Fashion store · Social media & Meta Ads',
     summary:
       'I managed Facebook, Instagram and Meta Ads for a fashion store in Panadura, writing the content in Sinhala and turning local parents and casual-wear buyers into WhatsApp and Messenger enquiries.',
     client: 'Madu Fashion, Panadura',
@@ -104,7 +103,7 @@ window.SITE.caseStudies = [
     slug: 'peak-moments-group',
     metaDescription: 'How I managed social media, shot reels and photos, and built three websites for the Peak Moments group of photography brands in Sri Lanka.',
     title: 'Peak Moments Group',
-    kicker: 'PM · PMR · ILM — Social media, reels & content',
+    kicker: 'Three photography brands · Social media, reels & Meta Ads',
     summary:
       'I managed social media for three photography brands: the content calendar, reels from the brands’ own shoots, campaigns aimed at enquiries, and the websites the posts point to.',
     client: 'Peak Moments, Peak Moments by Rumesh & I Like Media',
@@ -119,8 +118,6 @@ window.SITE.caseStudies = [
     },
     problem:
       'Three photography brands under one roof, each with its own audience: lifestyle shoots, a personal wedding brand and corporate media. Each needed its own voice, a steady flow of Facebook and Instagram content and a clear path from post to booking, without the group looking like three unrelated businesses or tripling the workload.',
-    // CONFIRM before publishing: the Meta Ads bullet below is phrased from your brief.
-    // Edit it to match exactly what you ran (boosted posts vs. Ads Manager campaigns).
     actions: [
       'Ran Facebook and Instagram for all three brands from one shared content calendar, with a different audience, tone and content mix for each.',
       'Photographed and filmed boutique weddings and corporate events, then edited and colour-graded the footage into reels, carousels and posts.',
@@ -156,7 +153,7 @@ window.SITE.caseStudies = [
     slug: 'tranquil-rest',
     metaDescription: 'How I rebranded a riverside guest house in Kosnathota, Sri Lanka: new social media, a direct-booking website and a custom room and billing system.',
     title: 'Tranquil Rest',
-    kicker: 'Riverside guest house — Full digital presence',
+    kicker: 'Riverside guest house · Rebrand, social media & web',
     summary:
       'I rebuilt a riverside guest house’s whole online presence in Kosnathota: a new brand, Facebook, Instagram and Google Business Profile, a direct-booking website, and a custom room management and billing system.',
     client: 'Tranquil Rest, Kosnathota',
@@ -206,7 +203,7 @@ window.SITE.caseStudies = [
     slug: 'space-billiards',
     metaDescription: 'Case study: brand identity, social media content, highlight reels and giveaway campaigns for a billiards venue in Sri Lanka, by Shavindu Rashmika.',
     title: 'Space Billiards',
-    kicker: 'Billiards venue — Social media, reels & giveaway campaigns',
+    kicker: 'Billiards venue · Social media, reels & giveaways',
     summary:
       'I managed social media for a billiards venue: a weekly content calendar, 9-ball highlight reels, promo creatives and giveaways that bring players through the door.',
     client: 'Space Billiards',
@@ -222,8 +219,6 @@ window.SITE.caseStudies = [
     },
     problem:
       'The venue needed more than a page that posted its opening hours. It needed to give people a reason to follow, share and come in to play.',
-    // CONFIRM before publishing: the Meta Ads part of the giveaway bullet is phrased
-    // from your brief. Edit it to match what you ran (boosted posts vs. Ads Manager).
     actions: [
       'Managed Facebook and Instagram on a weekly content calendar, mixing promos, match highlights and community posts.',
       'Filmed and edited 9-ball match-highlight reels that show the venue in action.',

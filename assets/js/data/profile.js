@@ -10,7 +10,7 @@ window.SITE.profile = {
   shortName: 'shavindu',
   url: 'https://shavinduportfolio27.vercel.app/', // live site — used for share tags, canonical URLs and sitemap.xml
   location: 'Sri Lanka',
-  headline: 'Social Media Strategist & Visual Creator',
+  headline: 'Social Media Manager · Meta Ads · Visual Creator',
   tagline: 'I plan the strategy, shoot the content and build the page it lands on.',
   summary:
     'I manage Facebook and Instagram, and run Meta Ads that turn local audiences into WhatsApp and Messenger enquiries. I shoot, edit and design the content myself.',

@@ -1,6 +1,6 @@
 # Shavindu Rashmika — Portfolio
 
-Portfolio of **W.S.R. Rathnayaka (Shavindu Rashmika)**, Social Media Strategist & Visual Creator.
+Portfolio of **W.S.R. Rathnayaka (Shavindu Rashmika)**, Social Media Manager · Meta Ads · Visual Creator.
 
 It's a static site: plain HTML, CSS and JavaScript with no framework. Everything the site needs is committed to the repo, including the built CSS and prerendered HTML, so **any static host works with no build step** (Vercel, Netlify, GitHub Pages, Cloudflare Pages).
 

@@ -28,11 +28,11 @@ window.SITE.projects = [
     summary:
       'A responsive website for Peak Moments’ lifestyle photography in Sri Lanka, built to turn visitors into booked clients.',
     description:
-      'The official home of Peak Moments. I designed and developed a responsive portfolio experience that puts the photography first, presenting services with clarity and guiding visitors toward enquiries — improving client acquisition for the studio.',
+      'The official website for Peak Moments. I designed and built a responsive site that puts the photography first, explains the services clearly and leads visitors to an enquiry, helping the studio win more clients.',
     highlights: [
-      'Responsive, image-led layouts that let the photography carry the brand',
-      'Clear service presentation and enquiry paths to improve client acquisition',
-      'Part of a three-brand web ecosystem built for the Peak Moments group',
+      'Image-led, responsive layouts where the photography carries the brand',
+      'Clear service pages and enquiry paths to bring in more clients',
+      'One of three websites I built for the Peak Moments group',
     ],
     stack: ['Web Design', 'Responsive UI', 'SEO'],
     links: { live: 'https://peakmomentslifestyle.com' },
@@ -49,11 +49,11 @@ window.SITE.projects = [
     summary:
       'A website for a personal wedding photography brand, with a booking flow designed to make enquiring quick and easy.',
     description:
-      'A dedicated platform for the personal photography brand of Rumesh. The focus was UI/UX: a calm, editorial presentation of the work paired with a booking journey that removes friction for prospective clients.',
+      'The website for Rumesh’s personal photography brand. I focused on the UI/UX: a calm, editorial showcase of the work and a booking journey that’s easy for new clients to follow.',
     highlights: [
-      'Personal-brand storytelling through an editorial, portfolio-first layout',
-      'Booking-focused user journey designed to streamline customer enquiries',
-      'Optimised image presentation for fast, immersive browsing',
+      'An editorial, portfolio-first layout that tells Rumesh’s story',
+      'A user journey built around quick, simple enquiries',
+      'Optimised images, so the galleries load fast',
     ],
     stack: ['UI/UX', 'Web Design', 'Responsive UI'],
     links: { live: 'https://www.peakmomentsbyrumesh.com' },
@@ -70,11 +70,11 @@ window.SITE.projects = [
     summary:
       'A website for I Like Media’s commercial media and corporate photography services, with a credible, corporate feel.',
     description:
-      'The digital platform for I Like Media, the commercial arm of the group. The site communicates corporate media and photography services with credibility, structured service content and a polished visual identity.',
+      'The website for I Like Media, the group’s commercial arm. It presents corporate media and photography services with clear, structured service pages and a polished look that business clients can trust.',
     highlights: [
-      'Corporate-grade presentation focused on brand credibility',
+      'A corporate look built for credibility',
       'Structured service pages for commercial media and corporate photography',
-      'Consistent design language shared across the Peak Moments brands',
+      'The same design language as the other Peak Moments brands',
     ],
     stack: ['Web Design', 'Corporate UI', 'SEO'],
     links: { live: 'https://ilikemediacorporate.com' },
@@ -92,11 +92,11 @@ window.SITE.projects = [
     summary:
       'The booking website for a riverside guest house in Kosnathota, with direct WhatsApp booking and a 100/100 Lighthouse SEO score.',
     description:
-      'The official website for Tranquil Rest, a riverside guest house in Kosnathota, built as part of a full digital rebrand (see the case study for the social media and brand side). Guests browse the rooms and book directly over WhatsApp, with no third-party booking fees, and the site is tuned for search with a perfect Lighthouse SEO score.',
+      'The official website for Tranquil Rest, a riverside guest house in Kosnathota, built as part of a full rebrand (the case study covers the social media and brand side). Guests browse the rooms and book directly on WhatsApp with no third-party fees, and the site scores 100/100 for SEO on Lighthouse.',
     highlights: [
-      'Direct WhatsApp booking flow, so guests skip third-party booking fees',
+      'Direct booking on WhatsApp, with no third-party fees',
       '100/100 Lighthouse SEO score',
-      'Fast React + Vite build on Vercel, in the guest house’s new brand identity',
+      'A fast React + Vite build on Vercel, in the guest house’s new brand',
     ],
     stack: ['React (Vite)', 'Tailwind CSS', 'SEO', 'Vercel'],
     links: { live: 'https://tranquil-rest.vercel.app/' },
@@ -116,10 +116,10 @@ window.SITE.projects = [
     summary:
       'A custom-apparel marketplace where buyers design garments in a visual configurator and suppliers compete for the order in a live reverse auction.',
     description:
-      'CustomT brings custom apparel buyers and manufacturers into one marketplace. Buyers design garments in an interactive visual configurator, then suppliers compete in a live reverse auction. Supplier onboarding is protected by a KYB verification flow with documents stored on Cloudflare R2.',
+      'CustomT brings custom apparel buyers and manufacturers into one marketplace. Buyers design garments in an interactive visual configurator, then suppliers compete for the order in a live reverse auction. New suppliers go through a KYB (Know Your Business) check, with their documents stored on Cloudflare R2.',
     highlights: [
       'Interactive visual garment configurator',
-      'Real-time reverse-auction bidding engine over WebSockets (Socket.IO)',
+      'Real-time reverse-auction bidding over WebSockets (Socket.IO)',
       'KYB (Know Your Business) verification with document storage on Cloudflare R2',
       'API on Render, front-end on Vercel',
     ],
@@ -161,10 +161,10 @@ window.SITE.projects = [
     summary:
       'An online store for premium kids’ clothing, with checkout over WhatsApp, inventory kept in a database and a secure admin dashboard.',
     description:
-      'KIDSLA is a premium children’s clothing e-commerce web app. Orders are routed straight into WhatsApp for a familiar, high-conversion checkout, while a secure admin dashboard manages a MongoDB-backed inventory.',
+      'KIDSLA is an online store for premium children’s clothing. Orders go straight into WhatsApp, a checkout local buyers already know, and a secure admin dashboard manages the inventory in MongoDB.',
     highlights: [
-      'WhatsApp checkout routing for a frictionless local buying experience',
-      'MongoDB-backed product and inventory management',
+      'Orders sent straight to WhatsApp at checkout',
+      'Products and stock managed in MongoDB',
       'Secure admin dashboard for catalogue and stock control',
     ],
     stack: ['React (Vite)', 'Tailwind CSS', 'MongoDB', 'Vercel'],
@@ -182,11 +182,11 @@ window.SITE.projects = [
     summary:
       'A real-time multiplayer version of the Dam board game for Sri Lankan players. It runs in the browser, and players can send each other Sinhala reactions.',
     description:
-      'A web-based take on the traditional Dam board game, built for Sri Lankan players. Matches are played live over Socket.IO, and players express themselves with custom Sinhala reactions in the UI.',
+      'A web version of the traditional Dam board game, built for Sri Lankan players. Matches are played live over Socket.IO, and players can send each other custom Sinhala reactions.',
     highlights: [
       'Real-time multiplayer networking with Socket.IO',
-      'Custom Sinhala UI reactions tailored to local players',
-      'Runs in the browser — no install required',
+      'Custom Sinhala reactions for local players',
+      'Runs in the browser, with nothing to install',
     ],
     stack: ['React', 'Node.js', 'Socket.IO', 'Vercel'],
     links: { live: 'https://srilankan-dam-game-sandy.vercel.app/' },
@@ -203,11 +203,11 @@ window.SITE.projects = [
     summary:
       'A luxury storefront for natural Ceylon sapphires and fine jewellery from Ratnapura, with an interactive 3D ring viewer and buying over WhatsApp.',
     description:
-      'An experimental project: FACET (formerly Gem City) is a concept storefront for hand-selected natural sapphires and fine jewellery from Sri Lanka’s City of Gems, aimed at buyers worldwide. I built the site as a premium, data-driven catalogue: every stone is one line of data that feeds the grid, search, product dialog, pre-filled WhatsApp message and SEO schema, while trust features such as live video viewing, lab reports and insured delivery answer an overseas buyer’s concerns up front.',
+      'An experimental project. FACET (formerly Gem City) is a concept storefront for hand-selected natural sapphires and fine jewellery from Sri Lanka’s City of Gems, aimed at buyers worldwide. I built it as a data-driven catalogue: each stone is one line of data that feeds the grid, search, product dialog, pre-filled WhatsApp message and SEO schema. Trust features such as live video viewing, lab reports and insured delivery answer an overseas buyer’s concerns up front.',
     highlights: [
       'Data-driven catalogue of ~80 gems and jewellery pieces with filters, search and shareable links',
       'Interactive WebGL 3D ring viewer (three.js), loaded only when it scrolls into view',
-      'Multi-currency pricing (LKR, USD, GBP, EUR, AUD) and WhatsApp-first inquiry flow',
+      'Multi-currency pricing (LKR, USD, GBP, EUR, AUD) and a WhatsApp-first enquiry flow',
       'Dark luxury design system with WCAG AA contrast, self-hosted fonts and a journal of SEO articles',
     ],
     stack: ['HTML', 'CSS', 'JavaScript (ES modules)', 'three.js', 'WebP pipeline', 'Vercel'],
